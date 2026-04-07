@@ -1,0 +1,68 @@
+/* CSS K boxu s kodem, kredity GPT-5 mini */
+.editor-row {
+    display: flex;
+    align-items: stretch; /* make both children the same height */
+    gap: 120px;
+    /* align with nav left offset (nav uses margin:20px and padding-left:10%) */
+    margin-left: calc(20px + 10%);
+    padding-right: 20px;
+}
+
+.editor {
+    width: 900px;
+    max-width: calc(100% - 40px);
+    margin: 18px 0; /* vertical spacing only; horizontal alignment handled by .editor-row */
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #1e1e1e;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+.editor .code-area {
+    background: #1e1e1e;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1; /* allow code-area to grow to match sibling height */
+    box-sizing: border-box;
+}
+
+ol.code {
+    margin: 0;
+    padding: 8px 12px;
+    list-style: none;
+    counter-reset: linenumber;
+}
+
+ol.code li {
+    counter-increment: linenumber;
+    white-space: pre;
+    font-family: "Courier New", Courier, monospace;
+    color: #d4d4d4;
+    font-size: 13px;
+    line-height: 1.6;
+    padding: 0 4px;
+}
+
+ol.code li::before {
+    content: counter(linenumber);
+    display: inline-block;
+    width: 36px;
+    text-align: right;
+    margin-right: 12px;
+    color: #6a6a6a;
+}
+
+@media (max-width: 720px) {
+    .editor { width: 100%; margin: 12px 8px; }
+    .editor-row { flex-direction: column; margin-left: 0; padding-right: 0; }
+    .popis { width: 100%; }
+}
+
+.editor, .editor-row {
+    margin: 20px !important;
+}

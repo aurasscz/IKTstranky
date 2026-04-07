@@ -1,0 +1,34 @@
+body{
+    background-color: gainsboro  ;
+}
+
+.seznam {
+/* Ze stranky https://css.glass */
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(8.4px);
+    -webkit-backdrop-filter: blur(8.4px);
+    border: 1px solid rgba(255, 255, 255, 0.62);
+    padding: 20px;
+    margin: 20px;
+}
+
+.popis {
+    width: 680px;
+    max-width: calc(100% - 40px);
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 8px;
+    padding: 1px 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+    color: #111;
+    font-family: Arial, sans-serif;
+    flex-direction: column;
+    justify-content: center; 
+    box-sizing: border-box;
+    margin: 20px !important;
+}
+
+#s2{
+    margin-top: 8%;
+}

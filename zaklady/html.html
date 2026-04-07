@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="cs">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HTML</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="style-html.css">
+    <link rel="stylesheet" href="code-box.css">
+
+</head>
+<body>
+    <nav>
+        <a href="../index.html" class="odkaz1">Domů</a>
+        <a href="../zaklady/html.html" class="odkaz1">Základy HTML</a>
+        <a href="../zaklady/css.html" class="odkaz1">Základy CSS</a>
+    </nav>
+    <div class="seznam" id="1">
+        <h2>Základní osnova stránky v HTML</h2>
+        <p>HTML (HyperText Markup Language) je značkovací jazyk používaný k vytváření webových stránek. Základní struktura HTML dokumentu zahrnuje několik klíčových prvků (tagů):</p>
+        <ul>
+            <li>&lt;!DOCTYPE html&gt; - deklarace typu dokumentu pro prohlížeče</li>
+            <li>&lt;html lang="cs"&gt; - určí, že stránka je v Češtině, cs = Čeština, en = Angličtina apod.</li>
+            <li>&lt;head&gt; - obsahuje metadata (obsah, který uživatel stránky nevidí), jako je název stránky, sada znaků a odkazy na styly CSS</li>
+            <li>&lt;body&gt; - obsahuje viditelný obsah stránky, jako jsou texty, obrázky a odkazy</li>
+        </ul>       
+    </div>
+    <section class="editor-row">
+        <div class="editor">
+            <div class="code-area">
+                <ol class="code">
+                    <li>&lt;!doctype html&gt;</li>
+                    <li>&lt;html lang="cs"&gt;</li>
+                    <li>&lt;head&gt;</li>
+                    <li>  &lt;meta charset="utf-8"&gt;</li>
+                    <li>  &lt;link rel="stylesheet" href="style.css"&gt;</li>
+                    <li>  &lt;title&gt;Moje stránka&lt;/title&gt;</li>
+                    <li>&lt;/head&gt;</li>
+                    <li>&lt;body&gt;</li>
+                    <li>  &lt;h1&gt;Můj hlavní nadpis&lt;/h1&gt;</li>
+                    <li>&lt;/body&gt;</li>
+                    <li>&lt;/html&gt;</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="popis" id="1">
+            <h2>Popis kódu</h2>
+            <p>Tento kód představuje základní strukturu HTML dokumentu. Začíná deklarací typu dokumentu, následuje kořenový prvek &lt;html&gt; s atributem jazyka "cs" pro češtinu.</p>
+            <p>V &lt;head&gt; jsou uvedeny metadata, včetně nastavení znakové sady ( &lt;meta&gt;, utf-8 nám dovolí použít česká písmena jako ř,ž,ý,á,í... ) a názvu stránky ( &lt;title&gt; ). Odkaz na externí CSS soubor ( &lt;link&gt; ) umožňuje přidat stylování k naší stránce.</p>
+            <p>V &lt;body&gt; je hlavní obsah stránky, který zahrnuje nadpis &lt;h1&gt;. Nadpisy jsou označeny pomocí tagů &lt;h1&gt; až &lt;h6&gt;. Hlavní nadpis &lt;h1&gt; je nejvyšší úroveň nadpisu, Google ho čte, aby podle něho vyhledával stránku.</p>
+        </div>    
+            </section>
+
+    <!-- Druhá sekce -->  
+
+    <div class="seznam" id="s2">
+        <h2>&lt;div&gt;</h2>
+        <p>Tag &lt;div&gt; (division) v HTML je blokový kontejner používaný k seskupování a strukturování obsahu do logických sekcí. Nezpůsobuje žádné výchozí okraje, což je ideální pro tvorbu layoutu a stylování pomocí CSS (často s atributy class nebo id). Zalamuje řádek, takže prvky pod sebe.</p>
+        <ul>
+            <li>&lt;div&gt; - blokový kontejner pro seskupování a strukturování obsahu</li>
+            <li>&lt;p&gt; - odstavec textu uvnitř kontejneru</li>
+        </ul>       
+    </div>
+        
+    <section class="editor-row">
+        <div class="editor">
+            <div class="code-area">
+                <ol class="code">
+                    <li>&lt;!doctype html&gt;</li>
+                    <li>&lt;html lang="cs"&gt;</li>
+                    <li>&lt;head&gt;</li>
+                    <li>  &lt;meta charset="utf-8"&gt;</li>
+                    <li>  &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</li>
+                    <li>  &lt;title&gt;Moje stránka&lt;/title&gt;</li>
+                    <li>&lt;/head&gt;</li>
+                    <li>&lt;body&gt;</li>
+                    <li>  &lt;h1&gt;Můj hlavní nadpis&lt;/h1&gt;</li>
+                    <li>  &lt;div class="kontejner1"&gt;</li>
+                    <li>    &lt;p&gt;Sem můžeme napsat text, který chceme mít v kontejneru.&lt;/p&gt;</li>
+                    <li>  &lt;/div&gt;</li>
+                    <li>&lt;/body&gt;</li>
+                    <li>&lt;/html&gt;</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="popis" id="2">
+            <h2>Popis kódu</h2>
+            <p>Tento kód přidává odstavec textu uvnitř kontejneru &lt;div&gt;. Odstavec je blokový prvek, který se automaticky zalomí na nový řádek a vytvoří mezeru nad a pod sebou.</p>
+        </div>
+    </section>
+    </div>
+
+    <!-- Třetí sekce -->  
+    <div class="seznam" id="s2">
+        <h2>&lt;img&gt;</h2>
+        <p>Tag &lt;img&gt; (image) v HTML je používán k vložení obrázku do dokumentu. Nejde o blokový prvek, ale o vložený prvek (inline), který se zobrazuje v řádku textu. Pro jeho zobrazení je třeba zadat cestu k souboru obrázku v atributu src. Nebo ho můžeme vložit do kontejneru &lt;div&gt;, aby jsme mohli stylovat jeho umístění a vzhled pomocí css. Můžeme použít ještě atribut class pro přesně tohoto DIVu, pokud bychom jich na stránce měli více.</p>
+        <ul>
+            <li>&lt;img&gt; - prvek pro vložení obrázku</li>
+            <li>src - atribut určující cestu k souboru obrázku</li>
+            <li>alt - atribut poskytující alternativní text pro případ, že se obrázek nenačte</li>
+        </ul>       
+    </div>
+    <section class="editor-row">
+        <div class="editor">
+            <div class="code-area">
+                <ol class="code">
+                    <li>&lt;!doctype html&gt;</li>
+                    <li>&lt;html lang="cs"&gt;</li>
+                    <li>&lt;head&gt;</li>
+                    <li>  &lt;meta charset="utf-8"&gt;</li>
+                    <li>  &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</li>
+                    <li>  &lt;title&gt;Moje stránka&lt;/title&gt;</li>
+                    <li>&lt;/head&gt;</li>
+                    <li>&lt;body&gt;</li>
+                    <li>  &lt;h1&gt;Můj hlavní nadpis&lt;/h1&gt;</li>
+                    <li style="color: lightblue;">  &lt;img src="obrazek1.jpg" alt="Popis obrázku, který je bude na stránce, ale ne v kontejneru"&gt;</li>
+                    <li>  &lt;div&gt;</li>
+                    <li style="color: lightgreen">    &lt;img src="obrazek2.jpg" alt="Popis obrázku, který je v kontejneru"&gt;</li>
+                    <li>  &lt;/div&gt;</li>
+                    <li>&lt;/body&gt;</li>
+                    <li>&lt;/html&gt;</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="popis" id="1">
+            <h2>Popis kódu</h2>
+            <p>Tento kód přidává obrázky do stránky. <span style="color:lightblue; background-color: #1e1e1e;">První</span> obrázek je vložen přímo do těla stránky, zatímco <span style="color:lightgreen; background-color: #1e1e1e;">druhý</span> je umístěn uvnitř kontejneru &lt;div&gt;, což nám umožňuje lépe řídit jeho umístění a vzhled pomocí CSS.</p>
+        </div>
+    </section>
+
+    <!-- Čtvrtá sekce -->  
+    <div class="seznam" id="s2">
+        <h2>Fonty v HTML</h2>
+        <p>Pro text v html </p>
+        <ul>
+            <li>Spolehlivá je stránka fonts.google.com</li>
+            <li>Pro použití fontu z Google Fonts je třeba vložit odkaz do hlavičky (head) v HTML, který je označený jako "Embed code in the &lt;head&gt; of your html" na stránce Google Fonts.</li>
+            <li>Do CSS vložíme "font-family" viz. stránka "Základy CSS"</li>  
+        </ul>
+    </div>
+
+    <section class="editor-row">
+        <div class="editor">
+            <div class="code-area">
+                <ol class="code">
+                    <li>&lt;!doctype html&gt;</li>
+                    <li>&lt;html lang="cs"&gt;</li>
+                    <li>&lt;head&gt;</li>
+                    <li>  &lt;meta charset="utf-8"&gt;</li>
+                    <li>  &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</li>
+                    <li>  &lt;title&gt;Moje stránka&lt;/title&gt;</li>
+                    <li>  &lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;</li>
+                    <li>  &lt;link rel="preconnect" href="https://fonts.googleapis.com crossorigin"&gt;</li>
+                    <li>  &lt;link href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double:wght@100..900&family=Iosevka+Charon+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"&gt;</li>
+                    <li>&lt;/head&gt;</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="popis" id="p2">
+            <h2>Popis kódu</h2>
+            <p>Tento kod ukazuje základní styly pro &lt;div&gt; prvky. Margin-left posune "div" prvky o 20 pixelů na levou stranu a background-color nastaví světle šedou barvu pozadí.</p>              
+        </div>
+    </section>
+</div>
+
+</body>
+</html>
